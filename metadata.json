@@ -1,0 +1,6 @@
+{
+  "name": "Coin Live VIP",
+  "description": "India Coin Recharge & VIP Live Streaming app",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
